@@ -19,10 +19,26 @@
 
 ### ScWoerden
 
+Scwoerden gaf een aantal dezelfde problemen aan dus ik zal alleen de problemen behandelen die ik hierboven nog niet heb gebruikt.
 
+
+* Links do not have a discernible name
+* Select elements do not have associated label elements.
 
 ***
 
 ![0d4bd8dd-95ca-4cd6-8a89-ea9ae0e905bf](https://github.com/Tindyy/all-human-wcag-audit/assets/124198442/5fed0839-6ec9-4747-a825-8778f446dead)
 
 ***
+## Handmatige tests
+
+Vep:
+"Checklist 1 richt zich voornamelijk op webtoegankelijkheid en behandelt elementen zoals toetsenbordfocus, ARIA-rollen en interactieve besturingselementen. Checklist 2 beslaat een breder scala van webdesign- en ontwikkelingspraktijken, waaronder taalhelderheid, HTML-validatie en overwegingen voor mobiele apparaten. Afhankelijk van uw doelen kunt u een van beide of beide gebruiken om toegankelijkheid en bruikbaarheid te waarborgen.
+Afbeeldingen hebben geen alt-tekst voor schermlezergebruikers.
+Bij het toevoegen van nieuwe inhoud aan de website wordt de gebruiker onmiddellijk gericht op de wijzigende schuifregelaar met nieuwe informatie.
+Er is geen echte zichtbare volgorde van tabbladen bovenaan."
+
+ScWoerden:
+De eerste checklist richt zich op webtoegankelijkheid, waardoor websites bruikbaar zijn voor personen met beperkingen. De tweede checklist behandelt webgebruiksvriendelijkheid en codekwaliteit, en zorgt voor een goede gebruikerservaring voor alle gebruikers. Beide zijn essentieel voor het creëren van inclusieve en hoogwaardige webinhoud.
+
+Net als de Vep-website heeft ScWoerden geen alternatieve naam voor schermlezergebruikers. Het "formulier" element ontbeert een label, wat het voor gebruikers met schermlezers moeilijk maakt om het doel van het formulier te begrijpen. Elk invoerelement moet worden gekoppeld aan een bijbehorend label met behulp van de attributen "for" en "id". Zorg ervoor dat de socialemedia-links tekst bevatten die hun doel beschrijft. Schermlezers kunnen moeite hebben met het interpreteren van alleen pictogrammen.
