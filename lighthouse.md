@@ -23,7 +23,15 @@ Scwoerden gaf een aantal dezelfde problemen aan dus ik zal alleen de problemen b
 
 
 * Links do not have a discernible name
+1. Dit probleem doet zich voor wanneer hyperlinks op een webpagina geen duidelijke of beschrijvende tekst hebben die de bestemming van de link aangeeft. Oplossing: Zorg ervoor dat alle links op de pagina beschrijvende tekst of alt-tekst hebben die duidelijk aangeeft waar de link naartoe leidt
 * Select elements do not have associated label elements.
+1. Dit probleem ontstaat wanneer keuzemogelijkheden in een formulier (zoals dropdown-menu's) niet worden geassocieerd met bijbehorende labeltekst. Oplossing: Koppel elke selectie met een label dat de selectie beschrijft. Dit maakt het voor gebruikers duidelijk welke informatie ze moeten kiezen.
+*[id] attributes on active, focusable elements are not unique
+1. Als meerdere elementen op een pagina hetzelfde [id]-attribuut hebben, kan dit leiden tot conflicten en toegankelijkheidsproblemen, vooral bij het gebruik van scripts. Oplossing: Zorg ervoor dat alle [id]-attributen uniek zijn op de pagina, zodat ze gemakkelijk kunnen worden geïdentificeerd en benaderd.
+* Heading elements are not in a sequentially-descending order
+1. Dit betekent dat de hiërarchie van koppen (h1, h2, h3, enz.) niet correct is gestructureerd, wat de leesbaarheid voor schermlezers en zoekmachines kan belemmeren. Oplossing: Structureer uw koppen in een logische volgorde, waarbij h1 de belangrijkste kop is, gevolgd door h2 voor subonderwerpen enzovoort. Dit helpt bij de juiste hiërarchie en begrijpelijkheid.
+* Background and foreground colors do not have a sufficient contrast ratio.
+1.  Dit probleem treedt op wanneer de kleuren op de website te weinig contrast hebben, waardoor de tekst moeilijk leesbaar wordt voor mensen met visuele beperkingen. Oplossing: Zorg ervoor dat de kleuren van tekst en achtergrond een voldoende contrastverhouding hebben volgens de geldende toegankelijkheidsrichtlijnen, zoals de Web Content Accessibility Guidelines (WCAG). Dit kan worden bereikt door het aanpassen van de kleuren of het gebruik van andere visuele cues, zoals randen of schaduwen, om de tekst beter zichtbaar te maken
 
 ***
 
