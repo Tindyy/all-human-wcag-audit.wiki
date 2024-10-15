@@ -3,7 +3,7 @@
 ## Lighthouse test
 Accesibility: 92
 
-Found errors: 
+### Found errors: 
 
 Document doesn't have a `<title>` element
 
@@ -31,12 +31,41 @@ Links do not have a discernible name
 
 ![image](https://github.com/user-attachments/assets/0948e901-1506-4b45-af20-cedd07de2cbc)
 
+Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users
+
+A way to make links more accessible:
+
+
+`<h4>Neighborhood News</h4>`
+
+ `<p>Seminole tax hike: Seminole city managers are proposing a 75% increase in `
+
+ `property taxes for the coming fiscal year.`
+
+ `<a href="taxhike.html" aria-label="Read more about Seminole tax hike">[Read more...]</a>`
+
+ `</p> `
+
+ `<p>Baby Mayor: Seminole voters elect the city's youngest mayor ever by voting in 3 year`
+
+ `old Willy "Dusty" Williams in yesterday's mayoral election.`
+
+ `<a href="babymayor.html" aria-label="Read more about Seminole's new baby mayor">[Read more...]</a>`
+
+ `</p>`
+
+
+
 
 ***
 
-passed audits
+### Passed audits
 
 ![image](https://github.com/user-attachments/assets/99395125-7e7b-4e52-beab-059ef59d572a)
 
+_Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute_.
+
 ![image](https://github.com/user-attachments/assets/b0068430-8d02-43f3-9950-f61c00ca2617)
+
+_Low-contrast text is difficult or impossible for many users to read_
 
