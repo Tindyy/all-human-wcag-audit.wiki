@@ -75,6 +75,11 @@ _Low-contrast text is difficult or impossible for many users to read_
 ### Keyboard navigation
 The website’s interactive elements are generally navigable using the keyboard, but some focus indicators could be more visible for better accessibility.
 
+fix: 
+Ensure all interactive elements are keyboard accessible. Add a visible focus indicator (e.g., a border or background color change) for each navigable element.
+
+Use `:focus` pseudo-classes in CSS to make the focus state more prominent.
+
 ### Screen reader
 
 There's no clear evidence of ARIA labels for dynamic elements like buttons and menus, which might hinder screen reader effectiveness. Images also seem to lack proper alt text.
@@ -82,6 +87,5 @@ There's no clear evidence of ARIA labels for dynamic elements like buttons and m
 fix:
 Assign ARIA landmarks for complex interactions (e.g., forms, carousels) to make them more accessible
 
-For more info on ARIA landmarks and accessibility click here.
-
+For more info on ARIA landmarks and accessibility click [here](https://github.com/Tindyy/we-love-web-notes/wiki/Fenna-de-Wilde#2-aria-attributes)
 ### 
