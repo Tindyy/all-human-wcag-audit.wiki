@@ -69,3 +69,19 @@ _Informative elements should aim for short, descriptive alternate text. Decorati
 
 _Low-contrast text is difficult or impossible for many users to read_
 
+
+## Manual tests
+
+### Keyboard navigation
+The website’s interactive elements are generally navigable using the keyboard, but some focus indicators could be more visible for better accessibility.
+
+### Screen reader
+
+There's no clear evidence of ARIA labels for dynamic elements like buttons and menus, which might hinder screen reader effectiveness. Images also seem to lack proper alt text.
+
+fix:
+Assign ARIA landmarks for complex interactions (e.g., forms, carousels) to make them more accessible
+
+For more info on ARIA landmarks and accessibility click here.
+
+### 
