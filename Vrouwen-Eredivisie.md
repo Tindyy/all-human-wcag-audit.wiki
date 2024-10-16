@@ -88,4 +88,10 @@ fix:
 Assign ARIA landmarks for complex interactions (e.g., forms, carousels) to make them more accessible
 
 For more info on ARIA landmarks and accessibility click [here](https://github.com/Tindyy/we-love-web-notes/wiki/Fenna-de-Wilde#2-aria-attributes)
-### 
+
+### Colour contrast
+
+The color contrast is overall very good however in some parts of the website it could use improvement. for example in the image below, this could be a hinder for people who struggle with color blindness and vision problems
+
+![image](https://github.com/user-attachments/assets/cc1dfc95-bff1-4d02-a52a-e127b9066a4d)
+
